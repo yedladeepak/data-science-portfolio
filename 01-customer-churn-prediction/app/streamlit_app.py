@@ -12,10 +12,20 @@ from src.data import SERVICE_COLS  # noqa: E402
 
 st.set_page_config(page_title="Churn Risk Scorer", page_icon="📉", layout="wide")
 bundle_path = ROOT / "models" / "churn_model.joblib"
-if not bundle_path.exists():
-    st.error("Model not found. Train it first:  python -m src.train")
-    st.stop()
-bundle = joblib.load(bundle_path)
+
+
+@st.cache_resource(show_spinner="Training the churn model (first launch only)...")
+def get_bundle():
+    if bundle_path.exists():
+        try:
+            return joblib.load(bundle_path)
+        except Exception:
+            pass  # e.g. saved with a different library version -> retrain below
+    from src.model import build_bundle
+    return build_bundle()
+
+
+bundle = get_bundle()
 model, threshold = bundle["model"], bundle["threshold"]
 
 st.title("📉 Customer Churn Risk Scorer")

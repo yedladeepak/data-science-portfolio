@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepak Reddy Yedla — Data Science Portfolio</title>
+<meta name="description" content="End-to-end data science projects: churn prediction, customer segmentation & CLV, demand forecasting.">
+<style>
+  :root{--ink:#14213d;--muted:#5c677d;--line:#e3e7ee;--bg:#f7f8fb;--card:#fff;--accent:#2a6f97;--accent2:#c44536}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{background:var(--ink);color:#fff;padding:72px 0 56px}
+  header h1{margin:0 0 6px;font-size:40px;letter-spacing:-.5px}
+  header p{margin:0;color:#c9d2e3;font-size:18px;max-width:680px}
+  .links{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid #ffffff40;color:#fff;font-weight:600;font-size:14px}
+  .btn.primary{background:var(--accent);border-color:var(--accent)}
+  .btn:hover{text-decoration:none;filter:brightness(1.1)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:-32px 0 40px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 2px 8px #14213d0d}
+  .stat b{display:block;font-size:28px;color:var(--accent)} .stat span{color:var(--muted);font-size:14px}
+  section.project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:32px;margin-bottom:32px}
+  .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);background:#2a6f9714;padding:3px 9px;border-radius:99px;margin:0 6px 6px 0}
+  h2{margin:4px 0 6px;font-size:26px} .num{color:var(--muted);font-weight:500}
+  .lead{color:var(--muted);margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+  ul.results{padding-left:18px;margin:0} ul.results li{margin-bottom:6px}
+  figure{margin:0} figure img{width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
+  figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+  .figs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  .plinks{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+  .plinks a{border:1px solid var(--line);padding:7px 13px;border-radius:8px;font-size:14px;font-weight:600}
+  .plinks a.live{background:var(--accent);color:#fff;border-color:var(--accent)}
+  footer{color:var(--muted);font-size:14px;padding:24px 0 48px;text-align:center}
+  @media (max-width:760px){.grid,.figs,.stats{grid-template-columns:1fr} header h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Deepak Reddy Yedla</h1>
+    <p>MSc Data Science student at EPITA Paris. End-to-end machine-learning projects on real data, from cleaning and modelling to business decisions and deployment.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/yedladeepak/data-science-portfolio">View code on GitHub</a>
+      <a class="btn" id="hero-app" href="#churn">Live churn app</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="stats">
+    <div class="stat"><b>+54%</b><span>retention-campaign profit from churn targeting</span></div>
+    <div class="stat"><b>5.4×</b><span>lift: top-10% CLV customers bring 54% of future revenue</span></div>
+    <div class="stat"><b>−28%</b><span>forecast error vs. seasonal-naive baseline (bike demand)</span></div>
+  </div>
+
+  <section class="project" id="churn">
+    <span class="tag">Classification</span><span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">Streamlit</span>
+    <h2><span class="num">01</span> Customer Churn Prediction &amp; Retention Optimisation</h2>
+    <p class="lead">Which telecom customers are about to leave, why, and who is worth a retention offer?</p>
+    <div class="grid">
+      <ul class="results">
+        <li>7,043 customers; tuned LightGBM vs. logistic-regression baseline, <b>ROC-AUC 0.85</b> (5-fold CV + hold-out).</li>
+        <li>Calibrated probabilities feed an <b>expected-profit curve</b>: contacting customers above a 0.17 risk threshold earns <b>$67.3k vs. $43.9k</b> for a blanket campaign.</li>
+        <li>SHAP shows month-to-month contracts, short tenure, fiber internet and missing tech support drive churn.</li>
+        <li>Deployed as an interactive <b>Streamlit</b> risk scorer.</li>
+      </ul>
+      <figure><img src="assets/profit_curve.png" alt="Profit vs threshold curve"><figcaption>Expected campaign profit by decision threshold</figcaption></figure>
+    </div>
+    <div class="figs">
+      <figure><img src="assets/shap_summary.png" alt="SHAP summary"><figcaption>Churn drivers (SHAP)</figcaption></figure>
+      <figure><img src="assets/roc_pr_curves.png" alt="ROC and PR curves"><figcaption>ROC and precision-recall curves on the test set</figcaption></figure>
+    </div>
+    <div class="plinks">
+      <a class="live" id="app-link" href="#">▶ Try the live app</a>
+      <a href="https://github.com/yedladeepak/data-science-portfolio/tree/main/01-customer-churn-prediction">Code &amp; README</a>
+    </div>
+  </section>
+
+  <section class="project" id="clv">
+    <span class="tag">Clustering</span><span class="tag">Cohort analysis</span><span class="tag">Regression</span>
+    <h2><span class="num">02</span> Customer Segmentation &amp; Lifetime Value</h2>
+    <p class="lead">Who are an online retailer's best customers, and how much will each spend next quarter?</p>
+    <div class="grid">
+      <ul class="results">
+        <li>Cleaned <b>540k transactions</b> (anonymous orders, cancellations, fees) for 4,334 customers.</li>
+        <li>Cohort analysis: only <b>~19%</b> of new customers buy again the next month.</li>
+        <li>RFM + K-Means: <b>16% "Champions" generate 64% of revenue</b>.</li>
+        <li>Leakage-free, time-split CLV model (Tweedie LightGBM): the top 10% predicted customers capture <b>54% of next-quarter revenue</b>.</li>
+      </ul>
+      <figure><img src="assets/segments.png" alt="Customer segments"><figcaption>Segments and their share of revenue</figcaption></figure>
+    </div>
+    <div class="figs">
+      <figure><img src="assets/cohort_retention.png" alt="Cohort retention heatmap"><figcaption>Monthly cohort retention</figcaption></figure>
+      <figure><img src="assets/clv_gains_curve.png" alt="CLV gains curve"><figcaption>Share of future revenue captured by targeting top customers</figcaption></figure>
+    </div>
+    <div class="plinks"><a href="https://github.com/yedladeepak/data-science-portfolio/tree/main/02-customer-segmentation-clv">Code &amp; README</a></div>
+  </section>
+
+  <section class="project" id="bikes">
+    <span class="tag">Time-series forecasting</span><span class="tag">Backtesting</span><span class="tag">LightGBM</span>
+    <h2><span class="num">03</span> Day-Ahead Bike-Share Demand Forecasting</h2>
+    <p class="lead">How many bikes will be rented at each of 70 stations, every hour of tomorrow?</p>
+    <div class="grid">
+      <ul class="results">
+        <li>354k trips turned into <b>588k station-hours</b>; one global Poisson LightGBM model.</li>
+        <li>Leakage-safe features: lags at 24 h / 1 week, same-hour averages, calendar and US holidays.</li>
+        <li>3-month <b>walk-forward backtest</b>: station MAE −18%, system-wide WAPE <b>19.2% → 13.8%</b> vs. seasonal naive.</li>
+      </ul>
+      <figure><img src="assets/model_comparison.png" alt="Model comparison"><figcaption>Error by model and top features</figcaption></figure>
+    </div>
+    <div class="figs" style="grid-template-columns:1fr">
+      <figure><img src="assets/forecast_week.png" alt="Forecast vs actual week"><figcaption>Forecast vs. actual system-wide demand, test week in August 2015</figcaption></figure>
+    </div>
+    <div class="plinks"><a href="https://github.com/yedladeepak/data-science-portfolio/tree/main/03-bike-demand-forecasting">Code &amp; README</a></div>
+  </section>
+</main>
+<footer>Python · pandas · scikit-learn · LightGBM · SHAP · Streamlit · Jupyter — <a href="https://github.com/yedladeepak">github.com/yedladeepak</a></footer>
+<script>
+  // Set once the Streamlit app is deployed
+  const APP_URL = "";
+  if (APP_URL) { document.getElementById("app-link").href = APP_URL; document.getElementById("hero-app").href = APP_URL; }
+  else { document.getElementById("app-link").style.display = "none"; document.getElementById("hero-app").style.display = "none"; }
+</script>
+</body>
+</html>
