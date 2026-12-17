@@ -1,0 +1,127 @@
+{
+  "test_months": [
+    "2015-06",
+    "2015-07",
+    "2015-08"
+  ],
+  "n_station_hours": 588264,
+  "n_stations": 70,
+  "summary_mean_over_folds": {
+    "Seasonal naive (same hour last week)": {
+      "station_MAE": 0.4985,
+      "station_RMSE": 1.1884,
+      "station_WAPE": 0.8001,
+      "system_MAE": 8.3718,
+      "system_RMSE": 15.6666,
+      "system_WAPE": 0.1917
+    },
+    "Historical average (same hour, last 7 days)": {
+      "station_MAE": 0.5243,
+      "station_RMSE": 1.2129,
+      "station_WAPE": 0.8417,
+      "system_MAE": 18.3437,
+      "system_RMSE": 32.3264,
+      "system_WAPE": 0.4207
+    },
+    "LightGBM": {
+      "station_MAE": 0.409,
+      "station_RMSE": 0.8759,
+      "station_WAPE": 0.6565,
+      "system_MAE": 6.016,
+      "system_RMSE": 9.5085,
+      "system_WAPE": 0.1377
+    }
+  },
+  "per_fold": [
+    {
+      "month": "2015-06",
+      "model": "Seasonal naive (same hour last week)",
+      "station_MAE": 0.4957,
+      "station_RMSE": 1.1955,
+      "station_WAPE": 0.783,
+      "system_MAE": 8.8264,
+      "system_RMSE": 17.7637,
+      "system_WAPE": 0.1992
+    },
+    {
+      "month": "2015-06",
+      "model": "Historical average (same hour, last 7 days)",
+      "station_MAE": 0.5163,
+      "station_RMSE": 1.2079,
+      "station_WAPE": 0.8155,
+      "system_MAE": 18.2954,
+      "system_RMSE": 32.4021,
+      "system_WAPE": 0.4128
+    },
+    {
+      "month": "2015-06",
+      "model": "LightGBM",
+      "station_MAE": 0.4055,
+      "station_RMSE": 0.8934,
+      "station_WAPE": 0.6405,
+      "system_MAE": 6.9338,
+      "system_RMSE": 11.5043,
+      "system_WAPE": 0.1565
+    },
+    {
+      "month": "2015-07",
+      "model": "Seasonal naive (same hour last week)",
+      "station_MAE": 0.5166,
+      "station_RMSE": 1.2314,
+      "station_WAPE": 0.8285,
+      "system_MAE": 9.7272,
+      "system_RMSE": 19.4184,
+      "system_WAPE": 0.2228
+    },
+    {
+      "month": "2015-07",
+      "model": "Historical average (same hour, last 7 days)",
+      "station_MAE": 0.527,
+      "station_RMSE": 1.2086,
+      "station_WAPE": 0.8452,
+      "system_MAE": 17.9547,
+      "system_RMSE": 31.3268,
+      "system_WAPE": 0.4113
+    },
+    {
+      "month": "2015-07",
+      "model": "LightGBM",
+      "station_MAE": 0.4182,
+      "station_RMSE": 0.8897,
+      "station_WAPE": 0.6706,
+      "system_MAE": 6.0713,
+      "system_RMSE": 9.6904,
+      "system_WAPE": 0.1391
+    },
+    {
+      "month": "2015-08",
+      "model": "Seasonal naive (same hour last week)",
+      "station_MAE": 0.4833,
+      "station_RMSE": 1.1385,
+      "station_WAPE": 0.7889,
+      "system_MAE": 6.5618,
+      "system_RMSE": 9.8177,
+      "system_WAPE": 0.153
+    },
+    {
+      "month": "2015-08",
+      "model": "Historical average (same hour, last 7 days)",
+      "station_MAE": 0.5295,
+      "station_RMSE": 1.2222,
+      "station_WAPE": 0.8643,
+      "system_MAE": 18.7809,
+      "system_RMSE": 33.2503,
+      "system_WAPE": 0.438
+    },
+    {
+      "month": "2015-08",
+      "model": "LightGBM",
+      "station_MAE": 0.4033,
+      "station_RMSE": 0.8445,
+      "station_WAPE": 0.6584,
+      "system_MAE": 5.0428,
+      "system_RMSE": 7.3309,
+      "system_WAPE": 0.1176
+    }
+  ]
+}

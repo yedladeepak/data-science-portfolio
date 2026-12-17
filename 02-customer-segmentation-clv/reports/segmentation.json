@@ -1,0 +1,51 @@
+{
+  "n_customers": 4334,
+  "k": 4,
+  "silhouette_by_k": {
+    "2": 0.435,
+    "3": 0.34,
+    "4": 0.336,
+    "5": 0.316,
+    "6": 0.313,
+    "7": 0.309,
+    "8": 0.298
+  },
+  "profile": {
+    "Champions": {
+      "Recency": 8.0,
+      "Frequency": 10.0,
+      "Monetary": 3715.435,
+      "Customers": 686,
+      "Revenue": 5593496.43,
+      "Customer share": 0.158,
+      "Revenue share": 0.64
+    },
+    "Loyal": {
+      "Recency": 52.0,
+      "Frequency": 4.0,
+      "Monetary": 1357.535,
+      "Customers": 1182,
+      "Revenue": 2129199.84,
+      "Customer share": 0.273,
+      "Revenue share": 0.244
+    },
+    "New & Low-Spend": {
+      "Recency": 17.0,
+      "Frequency": 2.0,
+      "Monetary": 467.275,
+      "Customers": 820,
+      "Revenue": 443648.2,
+      "Customer share": 0.189,
+      "Revenue share": 0.051
+    },
+    "Lost / Hibernating": {
+      "Recency": 173.0,
+      "Frequency": 1.0,
+      "Monetary": 296.67,
+      "Customers": 1646,
+      "Revenue": 570883.17,
+      "Customer share": 0.38,
+      "Revenue share": 0.065
+    }
+  }
+}

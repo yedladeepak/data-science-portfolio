@@ -1,0 +1,52 @@
+{
+  "calibration_end": "2011-09-01",
+  "holdout_days": 100,
+  "n_customers": 3314,
+  "repeat_rate_holdout": 0.585,
+  "cv_mean": {
+    "Naive: historical spend rate": {
+      "MAE (\u00a3)": 693.7598,
+      "RMSE (\u00a3)": 2659.1796,
+      "Spearman": 0.4749,
+      "Top-10% revenue capture": 0.5049,
+      "AUC (will buy again)": 0.6842
+    },
+    "Ridge regression (log)": {
+      "MAE (\u00a3)": 640.0428,
+      "RMSE (\u00a3)": 2918.7926,
+      "Spearman": 0.539,
+      "Top-10% revenue capture": 0.5292,
+      "AUC (will buy again)": 0.7404
+    },
+    "LightGBM (Tweedie)": {
+      "MAE (\u00a3)": 609.6408,
+      "RMSE (\u00a3)": 3087.2496,
+      "Spearman": 0.5276,
+      "Top-10% revenue capture": 0.5437,
+      "AUC (will buy again)": 0.7155
+    }
+  },
+  "cv_std": {
+    "LightGBM (Tweedie)": {
+      "MAE (\u00a3)": 139.1917,
+      "RMSE (\u00a3)": 1799.8623,
+      "Spearman": 0.0299,
+      "Top-10% revenue capture": 0.1161,
+      "AUC (will buy again)": 0.0252
+    },
+    "Naive: historical spend rate": {
+      "MAE (\u00a3)": 96.0858,
+      "RMSE (\u00a3)": 1118.1553,
+      "Spearman": 0.0203,
+      "Top-10% revenue capture": 0.124,
+      "AUC (will buy again)": 0.0182
+    },
+    "Ridge regression (log)": {
+      "MAE (\u00a3)": 164.8472,
+      "RMSE (\u00a3)": 1907.2583,
+      "Spearman": 0.0204,
+      "Top-10% revenue capture": 0.1177,
+      "AUC (will buy again)": 0.0206
+    }
+  }
+}
