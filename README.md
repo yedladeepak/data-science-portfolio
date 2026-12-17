@@ -8,6 +8,8 @@ Three end-to-end projects on real public data, each with an EDA notebook, reprod
 | 2 | [Customer Segmentation & CLV](02-customer-segmentation-clv/) | Clustering · cohort analysis · regression | 4 RFM segments (16% of customers = 64% of revenue); CLV model's top decile captures **54% of next-quarter revenue** |
 | 3 | [Bike-Share Demand Forecasting](03-bike-demand-forecasting/) | Time-series forecasting · backtesting | Day-ahead station × hour forecasts; system error **19.2% → 13.8% WAPE** vs. seasonal naive |
 
+**🌐 Portfolio site:** https://yedladeepak.github.io/data-science-portfolio/ · **▶ Live churn app:** https://deepak-churn-predictor.streamlit.app
+
 **Tools:** Python, pandas, NumPy, scikit-learn, LightGBM, SHAP, SciPy, matplotlib, seaborn, Streamlit, Jupyter.
 
 ---

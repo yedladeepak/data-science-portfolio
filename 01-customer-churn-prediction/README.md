@@ -1,5 +1,7 @@
 # 📉 Customer Churn Prediction with Profit-Optimised Retention
 
+**▶ Live app: https://deepak-churn-predictor.streamlit.app**
+
 Predict which telecom customers are about to leave, explain **why**, and decide **who is worth a retention offer** — turning a classifier into a business decision.
 
 | | |
